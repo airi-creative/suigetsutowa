@@ -1,11 +1,18 @@
 # suigetsutowa
 
-Website version repository for `suigetsutowa.com`.
+Website version repository for [suigetsutowa.com](https://suigetsutowa.com) — my personal website, versioned and maintained here.
+
+## About
+
+This repository stores the source files and page versions of my personal website.
+Each project lives in its own folder, so pages can be updated and deployed independently.
 
 ## Projects
 
-- `todai-chaos-camp-profile/` - Personal profile page for 東大カオスキャンプ, focused on calligraphy, AI, UX, and haptic interaction.
+| Folder | Description |
+| --- | --- |
+| `todai-chaos-camp-profile/` | Personal profile page — calligraphy, AI, UX, and haptic interaction. |
 
 ## Notes
 
-This repository is intended to keep public website versions and project-specific pages for future deployment.
+Public website versions and project-specific pages are kept here for future deployment.

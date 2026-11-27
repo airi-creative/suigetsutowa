@@ -9,9 +9,7 @@ Each project lives in its own folder, so pages can be updated and deployed indep
 
 ## Projects
 
-| Folder | Description |
-| --- | --- |
-| `todai-chaos-camp-profile/` | Personal profile page — calligraphy, AI, UX, and haptic interaction. |
+- **Personal profile page** — calligraphy, AI, UX, and haptic interaction.
 
 ## Notes
 
